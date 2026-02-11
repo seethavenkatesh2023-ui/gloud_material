@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Template </title>
+    <style>
+        .box{
+            display: grid;
+            grid-template-areas: 
+            "header header header header"
+            "sidebar main main ads"
+            "footer footer footer footer";
+            grid-template-columns: 1fr 2fr 2fr 1fr;
+            grid-template-rows: auto 3fr auto;
+            gap: 10px;
+            height: 100vh;
+        }
+        .header{
+            grid-area: header;
+            background-color: red;
+            color: rgb(15, 213, 58);
+            padding: 20px;
+            text-align: center;
+        }
+        .sidebar{
+            grid-area: sidebar;
+            background-color: yellow;
+            padding: 20px;
+            text-align: center;
+        }
+        .main{
+            grid-area: main;
+            background-color: #f8b195;
+            padding: 20px;
+            text-align:center ;
+        }
+        .footer{
+            grid-area: footer;
+            background-color: lightgreen;
+            color: rgb(144, 180, 247);
+            padding: 20px;
+            text-align: center;
+        }
+        .ads{
+            grid-area: ads;
+            background-color: yellow;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="header">header</div>
+        <div class="sidebar">sidebar</div>
+        <div class="main"> 
+            <img src="../images (1).jpg" width="200px" height="200px">
+        </div>
+        <div class="ads">ads</div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>

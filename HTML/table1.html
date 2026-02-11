@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .descendant-selector p {
+            color: red; /* orange red*/
+            font-size: 20px;
+            background-color: #f5f5f5; /* light gary background*/
+            padding: 15px;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <form action="./submit.htm"> 
+        <label for="isermane">Username *</label>
+        <input type="text" id="username" name="username" required><br></br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"required><br></br>
+
+        <lable><input type="checkbox"> mango</lable>
+        <lable><input type="checkbox"> orange</lable>
+        <lable><input type="checkbox"> banana</lable>
+        <lable><input type="checkbox"> apple</lable><br></br>
+
+        <lable><input type="radio" name="gender">male</lable>
+        <lable><input type="radio" name="gender">female</lable>
+        <lable><input type="radio" name="gender" >others</lable><br></br>
+
+        <label for="birthdate"> BirthDate</label>
+        <input type="date" id="birthdate" name="birthdate" required><br></br>
+
+        <label for="quantity"> Quantity</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="10" required><br></br>
+
+        <input type="submit" value="submit" required><br></br>
+        
+    </form>
+    <from>
+        <h1 >Hello every one</h1>
+        <h2 >Welcome to Gloud Academy</h2>
+        <h3 > Gloud Academy</h3>
+        <p>  We offer full stack web development course</p>
+    </from>
+    
+    
+    <div class="descendant-selector">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quaerat rerum sapiente ut. Nostrum saepe quam tenetur reprehenderit, repellat aut necessitatibus eos possimus quia quae aliquam magni blanditiis perferendis ipsam reiciendis!</p>
+    </div>
+    
+
+</body>
+</html>

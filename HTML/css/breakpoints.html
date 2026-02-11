@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakpoints Example</title>
+    <style>
+        body{
+            background-color: white;
+            font-size: 20px;
+            padding: 40px;
+            border: 20px dotted;
+            margin: 10px;
+
+        }
+        @media(max-width: 600px){
+            body{ 
+                background-color: lightyellow;
+                font-size: 14px;
+            }
+        }
+
+        @media(min-width:601px) and (max-width: 768x){
+            body{
+                background-color: lightgreen;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Breakpoints Example</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, magni eos? Aspernatur debitis iusto sed assumenda provident id quidem reiciendis dolore ipsum. Est obcaecati sunt hic rerum ullam, at ab!</p>
+    
+</body>
+</html>
